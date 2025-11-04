@@ -1,0 +1,28 @@
+{
+  "files": {
+    "main.css": "/static/css/main.52fd36ae.css",
+    "main.js": "/static/js/main.9f41d405.js",
+    "static/js/453.3c755954.chunk.js": "/static/js/453.3c755954.chunk.js",
+    "static/media/ChatGPT Image Nov 4, 2025, 02_43_24 PM.png": "/static/media/ChatGPT Image Nov 4, 2025, 02_43_24 PM.049849a25b23282904a8.png",
+    "static/media/Gemini_Generated_Image_jbpj02jbpj02jbpj.png": "/static/media/Gemini_Generated_Image_jbpj02jbpj02jbpj.09f35014e3140993282b.png",
+    "static/media/Gemini_Generated_Image_9rf1u49rf1u49rf1.png": "/static/media/Gemini_Generated_Image_9rf1u49rf1u49rf1.cb2d3b7ad6c15ba6d0fa.png",
+    "static/media/img1.jpg": "/static/media/img1.4834ac513cf62f43250b.jpg",
+    "static/media/chip1.jpg": "/static/media/chip1.5606383a2643bb5accbe.jpg",
+    "static/media/chip2.jpg": "/static/media/chip2.63fab9228e4a17759355.jpg",
+    "static/media/chip4.jpg": "/static/media/chip4.e96dfde5b58b1a1e259b.jpg",
+    "static/media/chip5.jpg": "/static/media/chip5.497464b0434754aca4b0.jpg",
+    "static/media/chip6.jpg": "/static/media/chip6.75ebe1e699cca851d426.jpg",
+    "static/media/chip3.jpg": "/static/media/chip3.b9790553f1c8b36787ab.jpg",
+    "static/media/blue-neon-light-city-background-600nw-2277661799.webp": "/static/media/blue-neon-light-city-background-600nw-2277661799.ab6fe771404bb390f4b4.webp",
+    "static/media/studenys.jpeg": "/static/media/studenys.93a6f29b7f5065962bb0.jpeg",
+    "static/media/logo.svg": "/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/index.html",
+    "main.52fd36ae.css.map": "/static/css/main.52fd36ae.css.map",
+    "main.9f41d405.js.map": "/static/js/main.9f41d405.js.map",
+    "453.3c755954.chunk.js.map": "/static/js/453.3c755954.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.52fd36ae.css",
+    "static/js/main.9f41d405.js"
+  ]
+}
